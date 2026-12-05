@@ -6,12 +6,12 @@ int main(){
     printf(" DATA TYPES \t \t SIZE(in bytes)\n");
      printf("---------------------------------------------------------\n");
 
-      printf(" size of char\t \t %zu bytes \n",(sizeof (short)));
-      printf(" size of int \t \t %zu bytes\n ",(sizeof (int)));
-      printf("size of long \t \t %zu bytes\n ",(sizeof(long)));
-      printf("size of float \t \t %zu bytes\n ",(sizeof (char)));
-      printf("size of short \t \t %zu bytes\n ",(sizeof (float)));
-      printf("size of double \t  %zu bytes\n ",(sizeof (double)));
+      printf("size of char\t\t%zu bytes\n", sizeof(char));
+      printf("size of short\t\t%zu bytes\n", sizeof(short));
+      printf("size of int\t\t%zu bytes\n", sizeof(int));
+      printf("size of long\t\t%zu bytes\n", sizeof(long));
+      printf("size of float\t\t%zu bytes\n", sizeof(float));
+      printf("size of double\t\t%zu bytes\n", sizeof(double));
       printf("---------------------------------------------------------\n");
 
       printf("Name:Pratik Adhikari\n");
