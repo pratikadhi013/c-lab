@@ -1,0 +1,9 @@
+{
+    "C_Cpp.debugShortcut": false,
+    "code-runner.showRunIconInEditorTitleMenu": true,
+    "code-runner.runInTerminal": true,
+    "code-runner.fileDirectoryAsCwd": true,
+    "code-runner.executorMap": {
+        "c": "\"C:\\MinGW\\bin\\gcc.exe\" \"$fullFileName\" -o \"$dir$fileNameWithoutExt.exe\" && \"$dir$fileNameWithoutExt.exe\""
+    }
+}
